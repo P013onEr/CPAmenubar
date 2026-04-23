@@ -1,0 +1,1 @@
+Native macOS menu bar app for CLIProxyAPI with embedded release runtime, service control, Codex quota display, and one-click local management.
